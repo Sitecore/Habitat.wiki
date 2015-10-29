@@ -11,3 +11,5 @@ Video introductions:
 1. Architecture Introduction: [Video](https://youtu.be/2CELqflPhm0)  
 2. Introduction to Modules: [Video](https://youtu.be/DgPrikqFe4s)  
 3. Introduction to Layers: [Video](https://youtu.be/XKLpTMuQT4Y)
+
+[**To Get Started Read The [[Getting Started]] section**]
