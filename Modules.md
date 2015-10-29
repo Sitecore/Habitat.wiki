@@ -2,8 +2,8 @@ The solution consists of the following modules:
 
 ###Project modules
 
-* [[Website]]
-* [[Design]]
+* [[Project/Website]]
+* [[Project/Design]]
 
 ###Domain modules
 
