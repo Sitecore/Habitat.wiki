@@ -9,3 +9,45 @@
 > *Website URL:* http://habitat.local/
 >
 > To change these settings see the "Configuring your settings" below
+
+###Habitat uses the following:
+
+* Sitecore XP 8.1 
+* Visual Studio **2015**
+* ASP.NET MVC
+* NuGet
+* Web Essentials
+* Sitecore Rocks
+* [Unicorn 3](https://github.com/kamsar/Unicorn)
+* Gulp [gulpjs.com](http://gulpjs.com/)
+* Sass [sass-lang.com](http://sass-lang.com/install)
+* Node (npm) [npmjs.com](https://www.npmjs.com/)
+
+###To install:
+
+1.  Clone this repository to your local file system.
+2.  Set up a clean Sitecore 8.1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx))
+3.  Open the solution in Visual Studio
+4.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer)
+5.  Run the Copy-Sitecore-Lib task
+6.  Rebuild the solution in Visual Studio 2015
+7.  Run the Publish-Framework-Projects task
+8.  Run the Publish-Domain-Projects task
+9.  Run the Publish-Project-Projects task
+10.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project. **Start with the Habitat configuration**
+11.  Be productive!
+
+###Gulp
+
+The project is configured to run Gulp through the taskrunner in Visual Studio 2015. 
+
+* The **Publish** tasks will publish all projects to the website location (see configuration below)
+* The **Auto-Publish-Design** automatically publishes .css files when changed (Configure Sass compilation in Visual Studio)
+
+###Configuring your settings
+
+To change these settings modify the following files:
+
+* /Solution Items/z.Habitat.DevSettings.config
+* /Solution Items/gulp-config.js  
+* /Solution Items/publishsettings.targets
