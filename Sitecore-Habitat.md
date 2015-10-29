@@ -1,0 +1,13 @@
+##What is the goal of this project?
+--------------------------------
+Habitat is a Sitecore solution framework focusing on three aspects:
+
+* Simplicity - *A consistent and discoverable architecture*
+* Flexibility - *Change and add quickly and without worry*
+* Extensibility - *Simply add new features without steep learning curve*
+
+Video introductions:  
+
+1. Architecture Introduction: [Video](https://youtu.be/2CELqflPhm0)  
+2. Introduction to Modules: [Video](https://youtu.be/DgPrikqFe4s)  
+3. Introduction to Layers: [Video](https://youtu.be/XKLpTMuQT4Y)
