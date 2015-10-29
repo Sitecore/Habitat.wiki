@@ -46,7 +46,7 @@ The project is configured to run Gulp through the taskrunner in Visual Studio 20
 
 ###Configuring your settings
 
-To change these settings modify the following files:
+To change the standard location of source, website files and website URL modify the following files:
 
 * /Solution Items/z.Habitat.DevSettings.config
 * /Solution Items/gulp-config.js  
