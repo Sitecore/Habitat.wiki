@@ -2,26 +2,26 @@ The solution consists of the following modules:
 
 ###Project modules
 
-* [[Modules/Website]]
-* [[Modules/Design]]
+* [[Project.Website]]
+* [[Project.Design]]
 
 ###Domain modules
 
-* [Accounts](src/Domain/Accounts/)
-* [Identity](src/Domain/Identity/)
-* [Language](src/Domain/Language/)
-* [Media](src/Domain/Media/)
-* [Metadata](src/Domain/Metadata/)
-* [Navigation](src/Domain/Navigation/)
-* [News](src/Domain/News/)
-* [Search](src/Domain/Search/)
-* [Social](src/Domain/Social/)
-* [PageContent](src/Domain/PageContent/)
+* [[Domain.Accounts]]
+* [[Domain.Identity]]
+* [[Domain.Language]]
+* [[Domain.Media]]
+* [[Domain.Metadata]]
+* [[Domain.Navigation]]
+* [[Domain.News]]
+* [[Domain.Search]]
+* [[Domain.Social]]
+* [[Domain.PageContent]]
 
 ###Framework modules
 
-* [Assets](src/Framework/Assets/)
-* [Indexing](src/Framework/Indexing/)
-* [Serialization](src/Framework/Serialization/)
-* [SitecoreExtensions](src/Framework/SitecoreExtensions/)
-* [Taxonomy](src/Framework/Taxonomy/)
+* [[Framework.Assets]]
+* [[Framework.Indexing]]
+* [[Framework.Serialization]]
+* [[Framework.SitecoreExtensions]]
+* [[Framework.Taxonomy]]
