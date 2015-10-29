@@ -1,4 +1,4 @@
-[Watch a Getting Started video here (but please read below as configuration might have changed)](https://youtu.be/SIh4bLGTaLE)
+[Watch a Getting Started video here (but please read below as configuration might have changed)](https://youtu.be/svN4pzbhEA0)
 
 > **Please note** that the project assumes the following settings:
 > 
