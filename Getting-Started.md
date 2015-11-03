@@ -27,15 +27,16 @@
 
 1.  Clone this repository to your local file system.
 2.  Set up a clean Sitecore 8.1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx))
-3.  Open the solution in Visual Studio
-4.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer)
-5.  Run the Copy-Sitecore-Lib task
-6.  Rebuild the solution in Visual Studio 2015
-7.  Run the Publish-Framework-Projects task
-8.  Run the Publish-Domain-Projects task
-9.  Run the Publish-Project-Projects task
-10.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project. **Start with the Habitat configuration**
-11.  Be productive!
+3.  Restore npm modules (run 'npm install' in the root of repository)
+4.  Open the solution in Visual Studio
+5.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer)
+6.  Run the Copy-Sitecore-Lib task
+7.  Rebuild the solution in Visual Studio 2015
+8.  Run the Publish-Framework-Projects task
+9.  Run the Publish-Domain-Projects task
+10.  Run the Publish-Project-Projects task
+11.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project. **Start with the Habitat configuration**
+12.  Be productive!
 
 ###Gulp
 
