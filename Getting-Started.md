@@ -35,8 +35,16 @@
 8.  Run the Publish-Framework-Projects task
 9.  Run the Publish-Domain-Projects task
 10.  Run the Publish-Project-Projects task
-11.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project. **Start with the Habitat configuration**
-12.  Be productive!
+11. Configuring your settings
+
+To change the standard location of source, website files and website URL modify the following files:
+
+* /Solution Items/z.Habitat.DevSettings.config
+* /Solution Items/gulp-config.js  
+* /Solution Items/publishsettings.targets
+
+12.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project. **Start with the Habitat configuration**
+13.  Be productive!
 
 ###Gulp
 
@@ -45,10 +53,4 @@ The project is configured to run Gulp through the taskrunner in Visual Studio 20
 * The **Publish** tasks will publish all projects to the website location (see configuration below)
 * The **Auto-Publish-Design** automatically publishes .css files when changed (Configure Sass compilation in Visual Studio)
 
-###Configuring your settings
-
-To change the standard location of source, website files and website URL modify the following files:
-
-* /Solution Items/z.Habitat.DevSettings.config
-* /Solution Items/gulp-config.js  
-* /Solution Items/publishsettings.targets
+###
