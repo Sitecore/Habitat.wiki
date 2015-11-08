@@ -30,10 +30,10 @@
 3.  Restore npm modules (open an administrator command-line and run 'npm install' in the root of repository)
 4.  Open the solution in Visual Studio
 5.  (optional) Configuring your settings if you are using other settings than default
-To change the standard location of source, website files and website URL modify the following files: 
-* /Solution Items/z.Habitat.DevSettings.config
-* /Solution Items/gulp-config.js  
-* /Solution Items/publishsettings.targets
+    To change the standard location of source, website files and website URL modify the following files: 
+    * /Solution Items/z.Habitat.DevSettings.config
+    * /Solution Items/gulp-config.js  
+    * /Solution Items/publishsettings.targets
 6.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer)
 7.  Run the 01-Copy-Sitecore-Lib task
 8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages
