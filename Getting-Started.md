@@ -52,4 +52,17 @@ The project is configured to run Gulp through the taskrunner in Visual Studio 20
 * The **Publish** tasks will publish all projects to the website location (see configuration below)
 * The **Auto-Publish-Design** automatically publishes .css files when changed (Configure Sass compilation in Visual Studio)
 
-###
+###SMTP Settings:
+
+Habitat project is using default Sitecore helper to send emails.
+You need to set correct smtp settings in Sitecore.config of your instance.
+
+##NOTE: Is you are planning to use ssl you need to add following section to your web.config
+ <system.net>
+  <mailSettings>
+    <smtp deliveryMethod="Network">
+      <network enableSsl="true" />
+    </smtp>
+  </mailSettings>
+ </system.net>
+
