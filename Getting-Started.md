@@ -55,14 +55,15 @@ The project is configured to run Gulp through the taskrunner in Visual Studio 20
 ###SMTP Settings:
 
 Habitat project is using default Sitecore helper to send emails.
-You need to set correct smtp settings in Sitecore.config of your instance.
+You need to set correct SMTP settings in Sitecore.config of your instance.
 
-**NOTE: Is you are planning to use ssl you need to add following section to your web.config**
-`<system.net>
-   <mailSettings>
-     <smtp deliveryMethod="Network">
-       <network enableSsl="true" />`
-    </smtp>
-   </mailSettings>
- </system.net>`
-
+**NOTE: Is you are planning to use secure connection with your SMTP server you need to add following section to your web.config**
+```xml
+<system.net>
+ <mailSettings>
+   <smtp deliveryMethod="Network">
+     <network enableSsl="true" />
+   </smtp>
+ </mailSettings>
+</system.net>
+```
