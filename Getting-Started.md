@@ -58,11 +58,11 @@ Habitat project is using default Sitecore helper to send emails.
 You need to set correct smtp settings in Sitecore.config of your instance.
 
 **NOTE: Is you are planning to use ssl you need to add following section to your web.config**
-` <system.net>`
-  `<mailSettings>`
-    `<smtp deliveryMethod="Network">`
-      `<network enableSsl="true" />`
-    `</smtp>`
-  `</mailSettings>`
- `</system.net>`
+`<system.net>
+   <mailSettings>
+     <smtp deliveryMethod="Network">
+       <network enableSsl="true" />`
+    </smtp>
+   </mailSettings>
+ </system.net>`
 
