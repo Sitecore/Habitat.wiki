@@ -10,18 +10,7 @@
 >
 > To change these settings see the "Configuring your settings" below
 
-###Habitat uses the following:
-
-* Sitecore XP 8.1 
-* Visual Studio **2015**
-* ASP.NET MVC
-* NuGet
-* Web Essentials
-* Sitecore Rocks
-* [Unicorn 3](https://github.com/kamsar/Unicorn)
-* Gulp [gulpjs.com](http://gulpjs.com/)
-* Sass [sass-lang.com](http://sass-lang.com/install)
-* Node (npm) [npmjs.com](https://www.npmjs.com/)
+**Please check the [[04 Resources] page for the tools needed**
 
 ###To install:
 
