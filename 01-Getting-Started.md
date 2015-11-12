@@ -10,6 +10,8 @@
 >
 > To change these settings see the "Configuring your settings" below
 
+###Prerequisites
+
 **Please check the [[Resources|04 Resources]] page for the tools needed**
 
 ###To install:
