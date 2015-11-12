@@ -2,8 +2,8 @@ The solution consists of the following modules:
 
 ###Project modules
 
-* [[Project.Website]]
-* [[Project.Design]]
+* [[Project.Website|02.01 Project.Website]]
+* [[Project.Design|02.01 ]]
 
 ###Domain modules
 
@@ -23,5 +23,5 @@ The solution consists of the following modules:
 * [[Framework.Assets]]
 * [[Framework.Indexing]]
 * [[Framework.Serialization]]
-* [[Framework.SitecoreExtensions]]
+* [[Framework.SitecoreExtensions|02.01Framework.SitecoreExtensions]]
 * [[Framework.Taxonomy]]
