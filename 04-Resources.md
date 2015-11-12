@@ -13,4 +13,4 @@ These are the tools and practises currently used by the development team in Habi
 * Unit tests: xUnit
 * Specification Testing: SpecFlow
 
-Sitecore does not endorse any particular third-party tool. The tools in the current release were chose because of a number of reasons including popularity and ease of licensing. This does not preclude using other tools in Habitat or changing any third-party tool for another depending on feedback from the Sitecore community.
+Sitecore does not endorse any particular third-party tool. The tools in the current release were chosen because of a number of reasons including popularity and ease of licensing. This does not preclude using other tools in Habitat or changing any third-party tool for another depending on feedback from the Sitecore community.
