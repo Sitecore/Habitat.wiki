@@ -12,4 +12,4 @@ Video introductions:
 2. Introduction to Modules: [Video](https://youtu.be/DgPrikqFe4s)  
 3. Introduction to Layers: [Video](https://youtu.be/XKLpTMuQT4Y)
 
-**To get started on Habitat, read the [[Getting Started]] section**
+**To get started on Habitat, read the [[Getting Started|01 Getting Started]] section**
