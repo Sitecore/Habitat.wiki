@@ -26,10 +26,10 @@
     * /Solution Items/gulp-config.js  
     * /Solution Items/publishsettings.targets
 6.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer).
-7.  Run the 01-Copy-Sitecore-Lib task.
+7.  Run the _01-Copy-Sitecore-Lib_ task.
 8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages.
-9.  Run the 02-Publish-All-Projects task.
-10.  Run the Apply-Xml-Transform task.
+9.  Run the _02-Publish-All-Projects_ task.
+10.  Run the _Apply-Xml-Transform_ task.
 11.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project.
     * Start with the Habitat.Framework.Serialization project
     * Next the Habitat.Framework.* projects
