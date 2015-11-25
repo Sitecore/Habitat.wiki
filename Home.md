@@ -1,5 +1,4 @@
 ##What is the goal of this project?
---------------------------------
 Habitat is a Sitecore solution framework focusing on three aspects:
 
 * Simplicity - *A consistent and discoverable architecture*
