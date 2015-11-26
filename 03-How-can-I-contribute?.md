@@ -9,7 +9,7 @@ In summary:
 3. [Submit a pull request back to the 'master' branch](https://help.github.com/articles/proposing-changes-to-a-project-with-pull-requests/).
 4. The team will review and comment on your feature.
 5. If the feature is accepted, the team will submit a task to the internal project backlog to merge in the feature.
-6. Your feature will be distributed a part of the Habitat project - and you will be on the Hall of Fame forever.
+6. Your feature will be distributed a part of the Habitat project - and you will be in the Hall of Fame forever.
 
 ###What can I contribute?
 We are looking for all types of features and functionality which makes sense in a Sitecore solution. This means: If you have created a cool feature or functionality on your latest website project, then tell us about it! If you have a module on marketplace which would fit neatly into the project framework, lets have it!
