@@ -14,12 +14,14 @@ In summary:
 ###What can I contribute?
 We are looking for all types of features and functionality which makes sense in a Sitecore solution. This means: If you have created a cool feature or functionality on your latest website project, then tell us about it! If you have a module on marketplace which would fit neatly into the project framework, lets have it!
 
+Please feel free to submit an Issue here on Github describing your idea before, to see if the suggested feature sits well with the project.
+
 Please note:  
 *Generally any requirements on 3rd party commercial software will not be approved*  
 *All parts of your contribution must be complete free of any licensing and free to distribute*  
 *We reserve the right to change the terms of contribution at any time*  
 
-Also, please chack the [licensing terms](05 Licensing)
+Also, please check the [licensing terms](05 Licensing)
 
 ----------------
 * Use [meaningful names](http://blog.goyello.com/2013/05/17/express-names-in-code-bad-vs-clean/)
