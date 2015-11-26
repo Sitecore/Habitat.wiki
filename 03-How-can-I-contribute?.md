@@ -12,7 +12,9 @@ In summary:
 6. Your feature will be distributed a part of the Habitat project - and you will be in the Hall of Fame forever.
 
 ###What can I contribute?
-We are looking for all types of features and functionality which makes sense in a Sitecore solution. This means: If you have created a cool feature or functionality on your latest website project, then tell us about it! If you have a module on marketplace which would fit neatly into the project framework, lets have it!
+We are looking for all types of features and functionality which makes sense in a Sitecore solution. This means: If you have created a cool feature or functionality on your latest website project, then tell us about it! If you have a module on marketplace which would fit neatly into the project framework, lets have it!  
+
+Your contribution should typically be in the form of a new Feature module in the Domain layer. This means it should extend the functionality of the website. Please make sure that the feature is running in the Habitat website without additional design or layout changes. If you have suggestions for the Framework layer then please let us know too. We are always looking for good stuff.
 
 Please feel free to submit an Issue here on Github describing your idea before, to see if the suggested feature sits well with the project.
 
