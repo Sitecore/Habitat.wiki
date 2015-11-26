@@ -19,7 +19,7 @@ Please note:
 *All parts of your contribution must be complete free of any licensing and free to distribute*  
 *We reserve the right to change the terms of contribution at any time*  
 
-Also, please chack the [licensing terms](06 Licensing)
+Also, please chack the [licensing terms](05 Licensing)
 
 ----------------
 * Use [meaningful names](http://blog.goyello.com/2013/05/17/express-names-in-code-bad-vs-clean/)
