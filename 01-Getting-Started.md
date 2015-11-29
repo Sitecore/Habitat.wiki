@@ -19,7 +19,9 @@
 1.  Clone this repository to your local file system.
 2.  Set up a clean Sitecore 8.1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx)).
 3. Install the Webforms for Marketers module
-3.  Restore npm modules (open an administrator command-line and run 'npm install' in the root of repository).
+3.  Restore npm modules
+    * Make sure you have the version 4+ of node.js [Download here](https://nodejs.org/)
+    * Open an administrator command-line and run 'npm install' in the root of repository.
 4.  Open the solution in Visual Studio.
 5.  (optional) Configuring your settings if you are using other settings than default:  
     To change the standard location of source, website files and website URL modify the following files: 
@@ -31,12 +33,13 @@
 8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages.
 9.  Run the _02-Publish-All-Projects_ task.
 10.  Run the _Apply-Xml-Transform_ task.
-11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project.
-    * Start with the Habitat.Framework.Serialization project
-    * Next the Habitat.Framework.* projects
-    * Then the Habitat.* (except .website) projects
-    * Conclude with the Habitat.Website project
-    * *Alternately: run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Habitat.Framework.Serialization^Habitat.Framework.Assets^Habitat.Framework.Indexing^Habitat.Accounts^Habitat.Demo^Habitat.Teasers^Habitat.Social^Habitat.Search^Habitat.PageContent^Habitat.News^Habitat.Navigation^Habitat.Metadata^Habitat.Media^Habitat.Language^Habitat.Identity^Habitat.Website*
+11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project. 
+    * **Note: The order of execution is important!:**
+        * Start with the Habitat.Framework.Serialization project
+        * Next the Habitat.Framework.* projects
+        * Then the Habitat.* (except .website) projects
+        * Conclude with the Habitat.Website project
+    * **Alternately:** run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Habitat.Framework.Serialization^Habitat.Framework.Assets^Habitat.Framework.Indexing^Habitat.Accounts^Habitat.Demo^Habitat.Teasers^Habitat.Social^Habitat.Search^Habitat.PageContent^Habitat.News^Habitat.Navigation^Habitat.Metadata^Habitat.Media^Habitat.Language^Habitat.Identity^Habitat.Website
 12.  Be productive!
 
 ###Gulp
