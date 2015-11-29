@@ -31,11 +31,12 @@
 8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages.
 9.  Run the _02-Publish-All-Projects_ task.
 10.  Run the _Apply-Xml-Transform_ task.
-11.  Open [/unicorn.aspx](http://habitat/unicorn.aspx) and synchronize the items to your project.
+11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project.
     * Start with the Habitat.Framework.Serialization project
     * Next the Habitat.Framework.* projects
     * Then the Habitat.* (except .website) projects
     * Conclude with the Habitat.Website project
+    * *Alternately: run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Habitat.Framework.Serialization^Habitat.Framework.Assets^Habitat.Framework.Indexing^Habitat.Accounts^Habitat.Demo^Habitat.Teasers^Habitat.Social^Habitat.Search^Habitat.PageContent^Habitat.News^Habitat.Navigation^Habitat.Metadata^Habitat.Media^Habitat.Language^Habitat.Identity^Habitat.Website*
 12.  Be productive!
 
 ###Gulp
