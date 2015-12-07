@@ -32,7 +32,7 @@
 7.  Run the _01-Copy-Sitecore-Lib_ task.
 8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages.
 9.  Run the _02-Publish-All-Projects_ task.
-10.  Run the _Apply-Xml-Transform_ task.
+10.  Run the _03_Apply-Xml-Transform_ task.
 11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project. 
     * **Note: The order of execution is important!:**
         * Start with the Foundation.Serialization project
