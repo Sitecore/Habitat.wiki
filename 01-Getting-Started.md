@@ -35,11 +35,11 @@
 10.  Run the _Apply-Xml-Transform_ task.
 11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project. 
     * **Note: The order of execution is important!:**
-        * Start with the Habitat.Framework.Serialization project
-        * Next the Habitat.Framework.* projects
-        * Then the Habitat.* (except .website) projects
+        * Start with the Foundation.Serialization project
+        * Next the Foundation.* projects
+        * Then the Feature.* (except .website) projects
         * Conclude with the Habitat.Website project
-    * **Alternately:** run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Habitat.Framework.Serialization^Habitat.Framework.Assets^Habitat.Framework.Indexing^Habitat.Accounts^Habitat.Demo^Habitat.Teasers^Habitat.Social^Habitat.Search^Habitat.PageContent^Habitat.News^Habitat.Navigation^Habitat.Metadata^Habitat.Media^Habitat.Language^Habitat.Identity^Habitat.Website
+    * **Alternately:** run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Foundation.Serialization%5EFoundation.Assets%5E5EFoundation.Indexing%5EFeature.Accounts%5EFeature.Person%5EFeature.Demo%5EFeature.Teasers%5EFeature.Social%5EFeature.Search%5EFeature.PageContent%5EFeature.News%5EFeature.Navigation%5EFeature.Metadata%5EFeature.Media%5EFeature.Language%5EFeature.Identity%5EHabitat.Website
 12.  Be productive!
 
 ###Gulp
