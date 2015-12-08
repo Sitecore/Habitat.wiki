@@ -39,7 +39,7 @@
         * Next the Foundation.* projects
         * Then the Feature.* (except .website) projects
         * Conclude with the Habitat.Website project
-    * **Alternately:** run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Foundation.Serialization%5EFoundation.Assets%5E5EFoundation.Indexing%5EFeature.Accounts%5EFeature.Person%5EFeature.Demo%5EFeature.Teasers%5EFeature.Social%5EFeature.Search%5EFeature.PageContent%5EFeature.News%5EFeature.Navigation%5EFeature.Metadata%5EFeature.Media%5EFeature.Language%5EFeature.Identity%5EHabitat.Website
+    * **Alternately:** run the following URL: http://habitat.local/unicorn.aspx?verb=Sync&configuration=Foundation.Serialization%5EFoundation.Assets%5EFoundation.Indexing%5EFeature.Accounts%5EFeature.Person%5EFeature.Demo%5EFeature.Teasers%5EFeature.Social%5EFeature.Search%5EFeature.PageContent%5EFeature.News%5EFeature.Navigation%5EFeature.Metadata%5EFeature.Media%5EFeature.Language%5EFeature.Identity%5EHabitat.Website
 12.  Be productive!
 
 ###Gulp
