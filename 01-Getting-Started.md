@@ -1,6 +1,6 @@
-[Watch a Getting Started video here (**but please read below as configuration might have changed**)](https://youtu.be/svN4pzbhEA0)
+[Watch a Getting Started video here (**but please read below as configuration might have changed**)](https://www.youtube.com/watch?v=FNqKZN9DH5I&feature=youtu.be)
 
-[![Sitecore Habitat - Getting Started](http://img.youtube.com/vi/svN4pzbhEA0/0.jpg)](http://www.youtube.com/watch?v=svN4pzbhEA0)
+[![Sitecore Habitat - Getting Started](http://img.youtube.com/vi/svN4pzbhEA0/0.jpg)](https://www.youtube.com/watch?v=FNqKZN9DH5I&feature=youtu.be)
 
 > **Please note** that the project assumes the following settings:
 > 
