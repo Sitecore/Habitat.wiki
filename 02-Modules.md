@@ -4,8 +4,9 @@ The solution consists of the following modules:
 
 ###Project modules
 
-* [[Project.Website|02.01.01 Project.Website]]
-* [[Project.Design|02.01.02 Project.Design]]
+* [[Project.Habitat|02.01.01 Project.Habitat]]
+* [[Project.Common|02.01.02 Project.Common]]
+* [[Project.Demo|02.01.02 Project.Demo]]
 
 ###Domain modules
 
