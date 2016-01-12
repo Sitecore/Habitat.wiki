@@ -38,6 +38,10 @@
       2. Next sync **all** projects. Unicorn will execute in the correct order.
 12.  Be productive!
 
+###Configuring multiple sites
+Habitat contains a Demo website for starting off demo scenarios on external pages. In order to configure this site, you need to configure your IIS and hosts file. 
+[@jflh](https://twitter.com/jflh) has a [blog post with the details](http://jflh.ca/2016-01-11-configuring-demo-habitat-local/).
+
 ###Gulp
 
 The project is configured to run Gulp through the taskrunner in Visual Studio 2015. 
