@@ -13,7 +13,7 @@ As result of this method new hidden input element will be added into form:
 Make sure that your `Get` action has no `HttpGet` ActionMethodSelector.
 
 So you controller will look like
-`csharp
+```c#
     public class SampleController : Controller
     {
       ...
@@ -31,7 +31,7 @@ So you controller will look like
         ...
         return this.View(model);
       } 
-`
+```
 
 
 [Source](http://reinoudvandalen.nl/blog/ultimate-fix-for-multiple-forms-on-one-page-with-sitecore-mvc/)
