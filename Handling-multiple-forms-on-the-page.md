@@ -38,7 +38,7 @@ public class SampleController : Controller
 ```
 
 And view will look like 
-```
+```c#
 @using (Html.BeginRouteForm(MvcSettings.SitecoreRouteName, FormMethod.Post))
 {
   @Html.FormHandler()
