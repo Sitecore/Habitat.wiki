@@ -37,5 +37,13 @@ public class SampleController : Controller
 } 
 ```
 
+And view will look like 
+```
+@using (Html.BeginRouteForm(MvcSettings.SitecoreRouteName, FormMethod.Post))
+{
+  @Html.FormHandler()
+  ...
+}
+```
 
 [Source](http://reinoudvandalen.nl/blog/ultimate-fix-for-multiple-forms-on-one-page-with-sitecore-mvc/)
