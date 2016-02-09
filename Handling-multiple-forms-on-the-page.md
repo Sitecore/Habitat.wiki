@@ -7,7 +7,7 @@ If you attempt to submit form in Sitecore all controller actions with `HttpPost`
 Solution:
 
 In your form you will need to call a method which will add the hidden input containing the rendering uniqueId like so:
-`@Html.FormHandler()` from **Foundation.SitecoreExtensions** library
+`@Html.FormHandler()` from **Foundation.SitecoreExtensions** library.
 As result of this method new hidden input element will be added into form:
 ```xml
 <input name="uid" type="hidden" value="09f203da-ee7f-44dd-9959-2de246e077a6" />
