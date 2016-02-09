@@ -14,22 +14,23 @@ Make sure that your `Get` action has no `HttpGet` ActionMethodSelector.
 
 So you controller will look like
 `csharp
-  public class SampleController : Controller
-  {
-    ...
-    //sample HttpGet action
-    public ActionResult DoSomething()
+    public class SampleController : Controller
     {
-      return this.View();
-    }
+      ...
+      //sample HttpGet action
+      public ActionResult DoSomething()
+      {
+        return this.View();
+      }
 
-    //sample HttpPost action
-    [HttpPost]
-    [ValidateRenderingId]
-    public ActionResult DoSomething(SomeModel model)
-    {
-      return this.View(model);
-    }
+      //sample HttpPost action
+      [HttpPost]
+      [ValidateRenderingId]
+      public ActionResult DoSomething(SomeModel model)
+      {
+        ...
+        return this.View(model);
+      } 
 `
 
 
