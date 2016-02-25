@@ -9,7 +9,7 @@ These are the tools and practises currently used by the development team in Habi
   * Extension: EditorConfig
 * User interface pattern: ASP.NET MVC
 * Css Extension Language [Sass](http://sass-lang.com/install)
-* Package management: NuGet and [Node (npm)](https://www.npmjs.com/)
+* Package management: NuGet, [Node (npm)](https://www.npmjs.com/) and [Bower](https://www.bower.io/)
 * Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
 * Item serialisation: [Unicorn 3](https://github.com/kamsar/Unicorn)
