@@ -1,6 +1,6 @@
 These are the tools and practises currently used by the development team in Habitat:
 
-* Sitecore XP 8.1 
+* Sitecore XP 8.1 Update-1
   * WFFM
 * Development: Visual Studio **2015**
 * User interface pattern: ASP.NET MVC
