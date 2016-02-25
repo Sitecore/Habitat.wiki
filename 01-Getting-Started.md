@@ -17,7 +17,7 @@
 ###To install:
 
 1.  Clone this repository to your local file system.
-2.  Set up a clean Sitecore 8.1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx)).
+2.  Set up a clean Sitecore 8.1 Update-1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx)).
 3. Install the Webforms for Marketers module
 4.  Restore npm modules
     * Make sure you have the version 4+ of node.js [Download here](https://nodejs.org/)
