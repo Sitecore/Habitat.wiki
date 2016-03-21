@@ -16,27 +16,30 @@
 
 ###To install:
 
-1.  Clone this repository to your local file system.
-2.  Set up a clean Sitecore 8.1 Update-1 website in the URL http://habitat.local/ and the location C:\Websites\Habitat.local\ (We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx)).
-3. Install the Webforms for Marketers module
-4.  Restore npm modules
+1. **Clone** this repository to your local file system.
+2. *(optional)* Configuring your settings if you are using other settings than default:  
+    * The default settings for Habitat are 
+        * URL: **http://habitat.local/** 
+        * Location: **C:\Websites\Habitat.local\**     
+    * To change the standard location of source, website files and website URL modify the following files: 
+        * /Solution Items/z.Habitat.DevSettings.config
+        * /Solution Items/gulp-config.js  
+        * /Solution Items/publishsettings.targets
+3. Set up a clean Sitecore install with the settings from the previous step
+    * We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx) for the install .
+    * Habitat requires:
+        * **Sitecore 8.1 Update-1**
+        * **Webforms for Marketers** module
+4. Restore Node modules
     * Make sure you have the version 4+ of node.js [Download here](https://nodejs.org/)
-    * Open an administrator command-line and run 'npm install' in the root of repository.
-5.  Open the solution in Visual Studio.
-5.  (optional) Configuring your settings if you are using other settings than default:  
-    To change the standard location of source, website files and website URL modify the following files: 
-    * /Solution Items/z.Habitat.DevSettings.config
-    * /Solution Items/gulp-config.js  
-    * /Solution Items/publishsettings.targets
-6.  Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer).
-7.  Run the _01-Copy-Sitecore-Lib_ task.
-8.  Rebuild the solution in Visual Studio 2015 to restore nuget packages.
-9.  Run the _02-Publish-All-Projects_ task.
-10.  Run the _03-Apply-Xml-Transform_ task.
-11.  Open [/unicorn.aspx](http://habitat.local/unicorn.aspx) and synchronize the items to your project. 
-      1. First start with the **Foundation.Serialization** project as this contains the solution root items
-      2. Next sync **all** projects. Unicorn will execute in the correct order.
-12.  Be productive!
+    * In an administrator command-line run **'npm install'** in the root of repository.
+5. Build and publish the solution
+    * Open an administrator command-line and run **'gulp'** in the root of repository.
+    * Alternately: 
+        * Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer).
+        * Switch the "Solution 'Habitat'"
+        * Run the "default" task
+
 
 ###Configuring multiple sites
 Habitat contains a Demo website for starting off demo scenarios on external pages. In order to configure this site, you need to configure your IIS and hosts file. 
