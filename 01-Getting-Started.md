@@ -36,21 +36,33 @@
 5. Build and publish the solution
     * Open an administrator command-line and run **'gulp'** in the root of repository.
     * Alternately: 
-        * Open the Visual Studio 2015 Task Runner Explorer (View | Other Windows | Task Runner Explorer).
+        * Open the **Visual Studio 2015** Task Runner Explorer (View | Other Windows | Task Runner Explorer).
         * Switch the "Solution 'Habitat'"
         * Run the "default" task
 
 
-###Configuring multiple sites
+####Configuring multiple sites
 Habitat contains a Demo website for starting off demo scenarios on external pages. In order to configure this site, you need to configure your IIS and hosts file. 
 [@jflh](https://twitter.com/jflh) has a [blog post with the details](http://jflh.ca/2016-01-11-configuring-demo-habitat-local/).
 
 ###Gulp
 
-The project is configured to run Gulp through the taskrunner in Visual Studio 2015. 
+The project is configured to run Gulp through the command line or using the Task Runner Explorer in Visual Studio 2015. 
 
-* The **Publish** tasks will publish all projects to the website location (see configuration below)
-* The **Auto-Publish-Design** automatically publishes .css files when changed (Configure Sass compilation in Visual Studio)
+In the initial installation running the **default** task will execute all the configuration and building tasks for the solution. If for some reason the set up fail, it is possible to run the install tasks one by one:
+* **01-Copy-Sitecore-Lib** will copy the assemblies from the Sitecore website to the solution
+* **02-Nuget-Restore** restores the Nuget packages used by all projects in the solution
+* **03-Publish-All-Projects** builds and publishes all the Visual Studio projects to the Sitecore website in the right order
+* **04-Apply-Xml-Transform** makes the needed changes to the web.config in the Sitecore website
+* **05-Sync-Unicorn** runs a complete synchronization of Unicorn for all projects in the right order
+
+#### Helper tasks
+
+* The **Auto-Publish-[...]** tasks helps by automatically publishing files on the fly.
+    * The **Auto-Publish-Css** automatically publishes .css files when changed (Configure Sass compilation in Visual Studio)
+    * The **Auto-Publish-Assemblies** task publishes assemblies as they are built using the standard Visual Studio build process
+    * The **Auto-Publish-Views** task publishes .cshtml files when they are change.
+* The **Publish-[...]** tasks helps you by manually publishing different types of files or project types to your website.
 
 ###SMTP Settings:
 
