@@ -27,6 +27,7 @@
         * /Solution Items/publishsettings.targets
 3. Set up a clean Sitecore install with the settings from the previous step
     * We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx) for the install .
+    * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
     * Habitat requires:
         * **Sitecore 8.1 Update-1**
         * **Webforms for Marketers** module
