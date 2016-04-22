@@ -2,7 +2,7 @@ These are the tools and practises currently used by the development team in Habi
 
 * Sitecore XP 8.1 Update-1
   * WFFM
-* Development: Visual Studio **2015**
+* Development: Visual Studio **2015** and .NET 4.6
   * Extension: Bundler & Minifier
   * Extension: Web Essentials 2015.1
   * Extension: Web Compiler
