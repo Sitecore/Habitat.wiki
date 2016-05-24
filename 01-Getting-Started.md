@@ -1,7 +1,3 @@
-[Watch a Getting Started video here (**but please read below as configuration might have changed**)](https://www.youtube.com/watch?v=FNqKZN9DH5I&feature=youtu.be)
-
-[![Sitecore Habitat - Getting Started](http://img.youtube.com/vi/svN4pzbhEA0/0.jpg)](https://www.youtube.com/watch?v=FNqKZN9DH5I&feature=youtu.be)
-
 > **Please note** that the project assumes the following settings:
 > 
 > *Source location:* C:\projects\Habitat\  
@@ -40,7 +36,6 @@
         * Open the **Visual Studio 2015** Task Runner Explorer (View | Other Windows | Task Runner Explorer).
         * Switch the "Solution 'Habitat'"
         * Run the "default" task
-
 
 ####Configuring multiple sites
 Habitat contains a Demo website for starting off demo scenarios on external pages. In order to configure this site, you need to configure your IIS and hosts file. 
