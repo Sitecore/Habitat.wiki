@@ -65,7 +65,7 @@ In the initial installation running the **default** task will execute all the co
 Habitat project is using default Sitecore helper to send emails.
 You need to set correct SMTP settings in Sitecore.config of your instance.
 
-**NOTE: Is you are planning to use secure connection with your SMTP server you need to add following section to your web.config**
+**NOTE: If you are planning to use secure connections with your SMTP server you need to add following section to your web.config**
 ```xml
 <system.net>
  <mailSettings>
