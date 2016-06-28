@@ -1,8 +1,8 @@
 > **Please note** that the project assumes the following settings:
 > 
 > *Source location:* C:\projects\Habitat\  
-> *Website location:* C:\websites\Habitat.local\  
-> *Website URL:* http://habitat.local/
+> *Website location:* C:\websites\Habitat.dev.local\  
+> *Website URL:* http://habitat.dev.local/
 >
 > To change these settings see the "Configuring your settings" below
 
@@ -15,8 +15,8 @@
 1. **Clone** this repository to your local file system.
 2. *(optional)* Configure your settings if you are using settings other than the defaults:  
     * The default settings for Habitat are 
-        * URL: **http://habitat.local/** 
-        * Location: **C:\Websites\Habitat.local\**     
+        * URL: **http://habitat.dev.local/** 
+        * Location: **C:\Websites\Habitat.dev.local\**     
     * To change the standard location of the source files, website files and website URL, modify the following files: 
         * /Solution Items/z.Habitat.DevSettings.config
         * /Solution Items/gulp-config.js  
