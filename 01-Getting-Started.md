@@ -8,7 +8,7 @@
 
 ###Prerequisites
 
-**Please check the [[Resources|04 Resources]] page for the tools needed**
+**Please check the [[Resources|02 Resources]] page for the tools needed**
 
 ###To install:
 
