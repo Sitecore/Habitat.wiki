@@ -5,6 +5,8 @@ Habitat is a Sitecore solution example built on a modular architecture. The arch
 * Flexibility - *Change and add quickly and without worry*
 * Extensibility - *Simply add new features without steep learning curve*
 
+For more information about the architecture and the principles and conventions behind it, please see the [Sitecore Helix guidelines](http://helix.sitecore.net)
+
 Video introductions:  
 
 1. Architecture Introduction: [Video](https://youtu.be/2CELqflPhm0)  
