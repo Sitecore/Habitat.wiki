@@ -33,6 +33,7 @@
 5. Build and publish the solution
     * Open an elevated command window and run **'gulp'** in the root of repository.
     * Alternatively: 
+        * Open **Visual Studio 2015** in Administrator Mode
         * Open the **Visual Studio 2015** Task Runner Explorer pane (View | Other Windows | Task Runner Explorer).
         * Switch to "Solution 'Habitat'"
         * Run the "default" task
