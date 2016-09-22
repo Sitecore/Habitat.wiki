@@ -8,7 +8,9 @@
 
 ###Prerequisites
 
-**Please check the [[Resources|02 Resources]] page for the tools needed**
+**Important!:** Always run your Visual Studio or Command Line with elevated privileges or *As Administrator*
+
+Please check the [[Resources|02 Resources]] page for the tools needed
 
 ###To install:
 
@@ -31,7 +33,7 @@
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
     * In an elevated command window run **'npm install'** in the root of repository.
 5. Build and publish the solution
-    * Open an elevated command window and run **'gulp'** in the root of repository.
+    * Open an command window with elevated privileges and run **'gulp'** in the root of repository.
     * Alternatively: 
         * Open **Visual Studio 2015** in *Administrator Mode*
         * Open the **Visual Studio 2015** Task Runner Explorer pane (View | Other Windows | Task Runner Explorer).
