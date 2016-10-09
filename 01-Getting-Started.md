@@ -20,6 +20,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
         * URL: **http://habitat.dev.local/** 
         * Location: **C:\Websites\Habitat.dev.local\**     
     * To change the standard location of the source files, website files and website URL, modify the following files: 
+        * **Please be aware to include or omit trailing slashes - as per the default**
         * /Solution Items/z.Habitat.DevSettings.config
         * /Solution Items/gulp-config.js  
         * /Solution Items/publishsettings.targets
