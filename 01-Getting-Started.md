@@ -28,7 +28,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
     * We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx) for the install.
     * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
     * Habitat requires:
-        * **Sitecore Experience Platform 8.2 Update 1** in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
+        * [Sitecore Experience Platform 8.2 Update 1] (https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx) in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
         * **Webforms for Marketers** module
 4. Restore Node.js modules
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
