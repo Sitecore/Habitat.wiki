@@ -13,6 +13,7 @@ These are the tools and practises currently used by the development team in Habi
 * Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
 * Item serialisation: [Unicorn 3](https://github.com/kamsar/Unicorn)
+  * Windows PowerShell 4.0 + (Requirement to Synch Unicorn via Gulp Task)
 * Bug-tracking: [GitHub](https://github.com/Sitecore/Habitat/issues)
 * CI server: TeamCity
 * Unit tests: xUnit
