@@ -8,7 +8,7 @@ These are the tools and practises currently used by the development team in Habi
 * User interface pattern: ASP.NET MVC
 * Css Extension Language: [Sass](http://sass-lang.com/install)
 * Front end framework: [Bootstrap 3](http://getbootstrap.com/)
-* Package management: NuGet, [Node (npm)](https://www.npmjs.com/) and [Bower](https://www.bower.io/)
+* Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
 * Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
 * Item serialisation: [Unicorn](https://github.com/kamsar/Unicorn)
