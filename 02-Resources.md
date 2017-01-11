@@ -3,16 +3,14 @@ These are the tools and practises currently used by the development team in Habi
 * Sitecore XP 8.2 update 1
   * WFFM
 * Development: Visual Studio **2015** and .NET 4.6
-  * Extension: Bundler & Minifier
-  * Extension: Web Essentials 2015.1
   * Extension: Web Compiler
   * Extension: EditorConfig
 * User interface pattern: ASP.NET MVC
-* Css Extension Language [Sass](http://sass-lang.com/install)
+* Css Extension Language: [Sass](http://sass-lang.com/install)
 * Package management: NuGet, [Node (npm)](https://www.npmjs.com/) and [Bower](https://www.bower.io/)
 * Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
-* Item serialisation: [Unicorn 3](https://github.com/kamsar/Unicorn)
+* Item serialisation: [Unicorn](https://github.com/kamsar/Unicorn)
   * Windows PowerShell 4.0 + (Requirement to Synch Unicorn via Gulp Task)
 * Bug-tracking: [GitHub](https://github.com/Sitecore/Habitat/issues)
 * CI server: TeamCity
@@ -22,6 +20,7 @@ These are the tools and practises currently used by the development team in Habi
 
 Sitecore does not endorse any particular third-party tool. The tools in the current release were chosen because of a number of reasons including popularity and ease of licensing. This does not preclude using other tools in Habitat or changing any third-party tool for another depending on feedback from the Sitecore community.
 
+The project uses the Bootstrap theme implemented in [Sitecore.Demo.Theme](https://github.com/Sitecore/Sitecore.Demo.Theme)
 
 ### Alternates
 #### Team Development for Sitecore
