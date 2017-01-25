@@ -29,7 +29,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
     * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
     * Habitat requires:
         * [**Sitecore Experience Platform 8.2 Update 1**](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx) in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
-        * [**Webforms for Marketers 8.2 Update 1**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update1.aspx) module
+        * [**Webforms for Marketers 8.2 Update 1**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update1.aspx) module. It should be installed prior to running Sync Unicorn gulp task. Also you may need to have running mongo instance when installing WFFM module, otherwise it may lead to never ending installation dialogue window.
 4. Restore Node.js modules
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
     * In an elevated command window run **'npm install'** in the root of repository.
