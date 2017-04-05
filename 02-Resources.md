@@ -1,7 +1,7 @@
 These are the tools and practises currently used by the development team in Habitat:
 
-* Sitecore XP 8.2 update 1
-  * WFFM
+* [Sitecore XP 8.2 rev. 161115 (update 1)](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx)
+  * [WFFM 8.2 rev 161129 (update 1)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update1.aspx)
 * Development: Visual Studio **2015** and .NET 4.6
   * Extension: Web Compiler
   * Extension: EditorConfig
