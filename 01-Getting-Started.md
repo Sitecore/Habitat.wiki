@@ -6,13 +6,13 @@
 >
 > To change these settings see the "Configuring your settings" below
 
-###Prerequisites
+### Prerequisites
 
 **Important!:** Always run your Visual Studio or Command Line with elevated privileges or *As Administrator*
 
 Please check the [[Resources|02 Resources]] page for the tools needed
 
-###To install:
+### To install:
 
 1. **Clone** this repository to your local file system.
 2. *(optional)* Configure your settings if you are using settings other than the defaults:  
@@ -41,7 +41,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
         * Switch to "Solution 'Habitat'"
         * Run the "default" task
 
-###Gulp
+### Gulp
 
 The project is configured to run Gulp through the command line or using the Task Runner Explorer pane in Visual Studio 2015. 
 
@@ -60,7 +60,7 @@ In the initial installation running the **default** task will execute all the co
     * The **Auto-Publish-Views** task publishes .cshtml files when they are changed.
 * The **Publish-[...]** tasks helps you by manually publishing different types of files or project types to your website.
 
-###SMTP Settings:
+### SMTP Settings:
 
 Habitat project uses the default Sitecore helpers to send emails.
 For this to work, you need to set the SMTP settings in Sitecore.config.
