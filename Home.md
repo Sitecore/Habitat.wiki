@@ -1,4 +1,4 @@
-##What is the goal of this project?
+## What is the goal of this project?
 Habitat is a Sitecore solution example built on a modular architecture. The architecture and methodology focuses on:
 
 * Simplicity - *A consistent and discoverable architecture*
