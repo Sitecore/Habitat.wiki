@@ -21,9 +21,9 @@ Please check the [[Resources|02 Resources]] page for the tools needed
         * Location: **C:\Websites\Habitat.dev.local\**     
     * To change the standard location of the source files, website files and website URL, modify the following files: 
         * **Please be aware to include or omit trailing slashes - as per the default**
-        * /Solution Items/src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
-        * /Solution Items/gulp-config.js  
-        * /Solution Items/publishsettings.targets
+        * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
+        * /gulp-config.js
+        * /publishsettings.targets
 3. Set up a clean Sitecore install with the settings from the previous step
     * We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx) for the install.
     * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
