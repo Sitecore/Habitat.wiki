@@ -26,3 +26,8 @@ The project uses the Bootstrap theme implemented in [Sitecore.Demo.Theme](https:
 ### Alternates
 #### Team Development for Sitecore
 A separate fork of the Habitat project with support for [Team Development for Sitecore (TDS)](https://www.teamdevelopmentforsitecore.com) is maintained by Hedgehog Development. [The Habitat TDS branch can be found here](https://github.com/HedgehogDevelopment/Habitat/tree/TDS)
+
+#### ORM
+If you are interested in using an ORM tool like Glass or Synthesis with Habitat, please refer to these examples:  
+https://github.com/kamsar/Habitat/tree/HabitatSynthesis  
+https://github.com/muso31/Habitat-Glass.Mapper
