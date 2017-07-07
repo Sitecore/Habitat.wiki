@@ -36,7 +36,8 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 5. Build and publish the solution using either:
     * Open an command window with elevated privileges and run **'gulp'** in the root of repository. 
     * Use Visual Studio:
-        * Open **Visual Studio 2015** in *Administrator Mode* by right-clicking on it and selecting **Run as administrator**.
+        * Open **Visual Studio 2015** in administrator mode by right-clicking on its icon and selecting **Run as administrator**.
+        * Open the Habitat solution.
         * Open the **Visual Studio 2015** Task Runner Explorer pane (**View** | **Other Windows** | **Task Runner Explorer**).
         * Switch to "Solution 'Habitat'"
         * Run the "default" task
