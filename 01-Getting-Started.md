@@ -30,14 +30,14 @@ Please check the [[Resources|02 Resources]] page for the tools needed
     * Habitat requires:
         * [**Sitecore Experience Platform 8.2 Update 1**](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx) in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
         * [**Webforms for Marketers 8.2 Update 1**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update1.aspx) module. It should be installed prior to running Sync Unicorn gulp task. Also you may need to have running mongo instance when installing WFFM module, otherwise it may lead to never ending installation dialogue window.
-4. Restore Node.js modules
+4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository. Notes:
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
-    * In an elevated command window run **'npm install'** in the root of repository.
-5. Build and publish the solution
-    * Open an command window with elevated privileges and run **'gulp'** in the root of repository.
-    * Alternatively: 
-        * Open **Visual Studio 2015** in *Administrator Mode*
-        * Open the **Visual Studio 2015** Task Runner Explorer pane (View | Other Windows | Task Runner Explorer).
+    * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Note.JS and other concerns are already set
+5. Build and publish the solution using either:
+    * Open an command window with elevated privileges and run **'gulp'** in the root of repository. 
+    * Use Visual Studio:
+        * Open **Visual Studio 2015** in *Administrator Mode* by right-clicking on it and selecting **Run as administrator**.
+        * Open the **Visual Studio 2015** Task Runner Explorer pane (**View** | **Other Windows** | **Task Runner Explorer**).
         * Switch to "Solution 'Habitat'"
         * Run the "default" task
 
