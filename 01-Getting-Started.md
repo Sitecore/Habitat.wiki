@@ -34,7 +34,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
     * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Note.JS and other concerns are already set
 5. Build and publish the solution using either:
-    * Open an command window with elevated privileges and run **'gulp'** in the root of repository. 
+    * Open an command window with elevated privileges and run **'gulp'** in the root of repository. (If gulp has not been installed globally, you can do so by running **'npm install -g gulp'**)
     * Use Visual Studio:
         * Open **Visual Studio 2015** in administrator mode by right-clicking on its icon and selecting **Run as administrator**.
         * Open the Habitat solution.
