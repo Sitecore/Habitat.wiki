@@ -14,7 +14,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 
 ### To install:
 
-1. **Clone** this repository to your local file system.
+1. **Clone** the [Habitat repository](https://github.com/Sitecore/Habitat/) to your local file system.
 2. *(optional)* Configure your settings if you are using settings other than the defaults:  
     * The default settings for Habitat are 
         * URL: **http://habitat.dev.local/** 
