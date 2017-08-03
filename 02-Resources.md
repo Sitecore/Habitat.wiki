@@ -5,7 +5,7 @@ These are the tools and practises currently used by the development team in Habi
 * Development: Visual Studio **2017** and .NET 4.6
   * Extension: Web Compiler
   * Extension: EditorConfig
-* User interface pattern: ASP.NET MVC
+* User interface pattern: ASP.NET MVC (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
 * Css Extension Language: [Sass](http://sass-lang.com/install)
 * Front end framework: [Bootstrap 3](http://getbootstrap.com/)
 * Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
