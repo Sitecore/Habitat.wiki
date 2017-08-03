@@ -1,8 +1,8 @@
 These are the tools and practises currently used by the development team in Habitat:
 
-* [Sitecore XP 8.2 rev. 161115 (update 1)](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx)
-  * [WFFM 8.2 rev 161129 (update 1)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update1.aspx)
-* Development: Visual Studio **2015** and .NET 4.6
+* [Sitecore Experience Platform 8.2 rev. 170614](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update4.aspx)
+  * [WFFM 8.2 rev 170518 (update 4)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx)
+* Development: Visual Studio **2017** and .NET 4.6
   * Extension: Web Compiler
   * Extension: EditorConfig
 * User interface pattern: ASP.NET MVC
@@ -11,7 +11,7 @@ These are the tools and practises currently used by the development team in Habi
 * Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
 * Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
-* Item serialisation: [Unicorn](https://github.com/kamsar/Unicorn)
+* Item serialisation: [Unicorn 4](https://github.com/kamsar/Unicorn)
   * Windows PowerShell 4.0 + (Requirement to Synch Unicorn via Gulp Task)
 * Bug-tracking: [GitHub](https://github.com/Sitecore/Habitat/issues)
 * CI server: TeamCity
