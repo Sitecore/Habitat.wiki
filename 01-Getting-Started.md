@@ -18,7 +18,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 2. *(optional)* Configure your settings if you are using settings other than the defaults:  
     * The default settings for Habitat are 
         * URL: **http://habitat.dev.local/** 
-        * Location: **C:\Websites\Habitat.dev.local\**     
+        * Location: **C:\Websites\Habitat.dev.local\\**     
     * To change the standard location of the source files, website files and website URL, modify the following files: 
         * **Please be aware to include or omit trailing slashes - as per the default**
         * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
@@ -32,7 +32,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
         * [**Webforms for Marketers 8.2 Update 4**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx) module. It should be installed prior to running Sync Unicorn gulp task. Also you may need to have running mongo instance when installing WFFM module, otherwise it may lead to never ending installation dialogue window.
 4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository. Notes:
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
-    * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Note.JS and other concerns are already set
+    * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Node.JS and other concerns are already set
 5. Build and publish the solution using either:
     * Open an command window with elevated privileges and run **'gulp'** in the root of repository. (If gulp has not been installed globally, you can do so by running **'npm install -g gulp'**)
     * Use Visual Studio:
