@@ -3,7 +3,7 @@ These are the tools and practices currently used by the development team in Habi
 You must install these to get Habitat running on your computer:
 * [Sitecore Experience Platform 8.2 rev. 170614](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update4.aspx)
 * Sitecore's [Web Forms for Marketers 8.2 rev 170518 (update 4)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx) module
-* Visual Studio **2017** and .NET 4.6. Install these extensions:
+* [Visual Studio 2017](https://www.visualstudio.com/downloads/) and .NET 4.6. Install these extensions:
   * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
   * ~~EditorConfig~~ (this is built into Visual Studio 2017)
   * [Sitecore Rocks](https://marketplace.visualstudio.com/items?itemName=JakobChristensen.SitecoreRocks)
