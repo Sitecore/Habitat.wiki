@@ -1,18 +1,23 @@
-These are the tools and practises currently used by the development team in Habitat:
+These are the tools and practices currently used by the development team in Habitat.
 
+You must install these to get Habitat running on your computer:
 * [Sitecore Experience Platform 8.2 rev. 170614](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update4.aspx)
-  * [WFFM 8.2 rev 170518 (update 4)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx)
-* Development: Visual Studio **2017** and .NET 4.6
-  * Extension: Web Compiler
-  * Extension: EditorConfig
-* User interface pattern: ASP.NET MVC (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
+* Sitecore's [Web Forms for Marketers 8.2 rev 170518 (update 4)](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx) module
+* Visual Studio **2017** and .NET 4.6. Install these extensions:
+  * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
+  * ~~EditorConfig~~ (this is built into Visual Studio 2017)
+  * [Sitecore Rocks](https://marketplace.visualstudio.com/items?itemName=JakobChristensen.SitecoreRocks)
+* [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx)
+* ASP.NET MVC for the user interface patterns (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
+* [Node.JS 4+](https://nodejs.org/)
+
+These are additional tools used in Habitat's creation. You do not need to install these:
 * Css Extension Language: [Sass](http://sass-lang.com/install)
 * Front end framework: [Bootstrap 3](http://getbootstrap.com/)
 * Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
-* Sitecore tools: [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) and Sitecore Rocks
 * Build scripts: [Gulp](http://gulpjs.com/)
 * Item serialisation: [Unicorn 4](https://github.com/kamsar/Unicorn)
-  * Windows PowerShell 4.0 + (Requirement to Synch Unicorn via Gulp Task)
+  * Windows PowerShell 4.0+ required to sync Unicorn via Gulp task
 * Bug-tracking: [GitHub](https://github.com/Sitecore/Habitat/issues)
 * CI server: TeamCity
 * Unit tests: xUnit
