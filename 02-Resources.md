@@ -11,7 +11,7 @@ You must install these to get Habitat running on your computer:
 * ASP.NET MVC for the user interface patterns (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
 * [Node.JS 4+](https://nodejs.org/)
 
-These are additional tools used in Habitat's creation. You do not need to install these:
+These are additional tools used in Habitat's creation. You do not need to install these just to run Habitat:
 * Css Extension Language: [Sass](http://sass-lang.com/install)
 * Front end framework: [Bootstrap 3](http://getbootstrap.com/)
 * Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
