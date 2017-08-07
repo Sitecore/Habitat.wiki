@@ -9,7 +9,7 @@ You must install these to get Habitat running on your computer:
   * [Sitecore Rocks](https://marketplace.visualstudio.com/items?itemName=JakobChristensen.SitecoreRocks)
 * [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx)
 * ASP.NET MVC for the user interface patterns (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
-* [Node.JS 4+](https://nodejs.org/)
+* [Node.JS 4+](https://nodejs.org/) NOTE: as of August 7, 2017, Node.JS 8.2.1 does not work. Use 6.11.2 instead.
 
 These are additional tools used in Habitat's creation. You do not need to install these just to run Habitat:
 * Css Extension Language: [Sass](http://sass-lang.com/install)
