@@ -30,9 +30,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
     * Habitat requires:
         * [**Sitecore Experience Platform 8.2 Update 4**](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update4.aspx) in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
         * [**Webforms for Marketers 8.2 Update 4**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx) module. It should be installed prior to running Sync Unicorn gulp task. Also you may need to have running mongo instance when installing WFFM module, otherwise it may lead to never ending installation dialogue window.
-4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository. Notes:
-    * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
-    * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Node.JS and other concerns are already set
+4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository.
 5. Build and publish the solution using either:
     * Open an command window with elevated privileges and run **'gulp'** in the root of repository. (If gulp has not been installed globally, you can do so by running **'npm install -g gulp'**)
     * Use Visual Studio:
