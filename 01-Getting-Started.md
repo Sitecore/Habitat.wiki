@@ -16,9 +16,9 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 
 1. **Clone** the [Habitat repository](https://github.com/Sitecore/Habitat/) to your local file system.
 2. Configure your settings if you are using settings other than the defaults specified at the top of this page. To change these settings, modify the below files. **Include or omit trailing slashes as per the default setting in each file!**
-** /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
-** /gulp-config.js
-** /publishsettings.targets
+    * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
+    * /gulp-config.js
+    * /publishsettings.targets
 3. Set up a clean Sitecore install with the settings from the previous step
     * We recommend using [Sitecore Instance Manager](https://marketplace.sitecore.net/Modules/S/Sitecore_Instance_Manager.aspx) for the install.
     * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
