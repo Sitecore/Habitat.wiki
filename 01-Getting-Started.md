@@ -15,7 +15,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 ### To install:
 
 1. **Clone** the [Habitat repository](https://github.com/Sitecore/Habitat/) to your local file system.
-2. Configure your settings if you are using settings other than the defaults specified at the top of this page. To change these settings, modify the below files. **Include or omit trailing slashes as per the default setting in each file!**
+2. Are you using settings other than the defaults specified at the top of this page? If yes, you need to update the below files. **Include or omit trailing slashes as per the default setting in each file!**
     * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
     * /gulp-config.js
     * /publishsettings.targets
