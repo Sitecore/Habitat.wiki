@@ -1,10 +1,10 @@
-> **Please note** that the project assumes the following settings:
-> 
-> *Source location:* C:\projects\Habitat\  
-> *Website location:* C:\websites\Habitat.dev.local\  
-> *Website URL:* http://habitat.dev.local/
->
-> To change these settings see the "Configuring your settings" below
+This project assumes the following settings:
+
+*Source location:* C:\projects\Habitat\  
+*Website location:* C:\websites\Habitat.dev.local\  
+*Website URL:* http://habitat.dev.local/
+
+To change these settings, see the "Configuring your settings" below
 
 ### Prerequisites
 
@@ -15,12 +15,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
 ### To install:
 
 1. **Clone** the [Habitat repository](https://github.com/Sitecore/Habitat/) to your local file system.
-2. *(optional)* Configure your settings if you are using settings other than the defaults:  
-    * The default settings for Habitat are 
-        * URL: **http://habitat.dev.local/** 
-        * Location: **C:\Websites\Habitat.dev.local\\**     
-    * To change the standard location of the source files, website files and website URL, modify the following files: 
-        * **Please be aware to include or omit trailing slashes - as per the default**
+2. Configure your settings if you are using settings other than the defaults specified at the top of this page. To change these settings, modify the below files. **Include or omit trailing slashes as per the default setting in each file!**
         * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
         * /gulp-config.js
         * /publishsettings.targets
