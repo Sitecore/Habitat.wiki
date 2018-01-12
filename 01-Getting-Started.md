@@ -27,7 +27,7 @@ Please check the [[Resources|02 Resources]] page for the tools needed
         * [**Webforms for Marketers 8.2 Update 4**](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update4.aspx) module. It should be installed prior to running Sync Unicorn gulp task. Also you may need to have running mongo instance when installing WFFM module, otherwise it may lead to never ending installation dialogue window.
 4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository.
 5. Build and publish the solution using either:
-    * Open an command window with elevated privileges and run **'gulp'** in the root of repository. (If gulp has not been installed globally, you can do so by running **'npm install -g gulp'**)
+    * Open a command window with elevated privileges and run **'gulp'** in the root of repository. (If gulp has not been installed globally, you can do so by running **'npm install -g gulp'**)
     * Use Visual Studio:
         * Open **Visual Studio 2017** in administrator mode by right-clicking on its icon and selecting **Run as administrator**.
         * Open the Habitat solution.
