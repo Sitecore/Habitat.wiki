@@ -1,17 +1,19 @@
 These are the tools and practices currently used by the development team in Habitat.
 
 You must install these to get Habitat running on your computer:
-* [Sitecore Experience Platform 8.2 Update 5](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update5.aspx)
-* Sitecore's [Webforms for Marketers 8.2 Update 5](https://dev.sitecore.net/Downloads/Web_Forms_For_Marketers/82/Web_Forms_For_Marketers_82_Update5.aspx) module
-* [Visual Studio 2017](https://www.visualstudio.com/downloads/) and .NET 4.6. Install these extensions:
+
+* [PowerShell version 5 or later](https://www.microsoft.com/en-us/download/details.aspx?id=50395)
+* [Visual Studio 2017](https://www.visualstudio.com/downloads/) and .NET 4.6.
+  * Within VS2017, install these extensions:
   * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
-  * ~~EditorConfig~~ (this is built into Visual Studio 2017)
-  * [Sitecore Rocks](https://marketplace.visualstudio.com/items?itemName=JakobChristensen.SitecoreRocks)
-* [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx)
-* ASP.NET MVC for the user interface patterns (on Windows 10, this is enabled by going to **Turn Windows Features On or Off** and selecting **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**)
-* [Node.JS 4+](https://nodejs.org/) Use the latest 6.x release. 8.x or newer won't work.
+* ASP.NET MVC for the user interface patterns
+  * On Windows 10, this is enabled by going to:
+    * **Turn Windows Features On or Off**
+    * Select **ASP.NET 4.7** from **Internet Information Services** > **World Wide Web Services** > **Application Development Features**
+* [Node.JS 4+](https://nodejs.org/). Please use the latest LTS version of Node (as of publishing, this is 8.11.3)
 
 These are additional tools used in Habitat's creation. You do not need to install these just to run Habitat:
+
 * Css Extension Language: [Sass](http://sass-lang.com/install)
 * Front end framework: [Bootstrap 3](http://getbootstrap.com/)
 * Package management: NuGet, [Node (npm)](https://nodejs.org/) and [Bower](https://www.bower.io/)
@@ -24,15 +26,18 @@ These are additional tools used in Habitat's creation. You do not need to instal
 * Specification Testing: SpecFlow
 * Environment: [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) (required only for Foundation.Installer module)
 
-Sitecore does not endorse any particular third-party tool. The tools in the current release were chosen because of a number of reasons including popularity and ease of licensing. This does not preclude using other tools in Habitat or changing any third-party tool for another depending on feedback from the Sitecore community.
+Sitecore does not endorse any particular third-party tool. The tools in the current release were chosen because of a number of reasons, including popularity and ease of licensing. Habitat is an example to show you how you can use these tools to accomplish a feature complete and functional solution. This does not preclude using other tools in your Helix solutions, or changing any third-party tool for another depending on feedback from the Sitecore community.
 
 The project uses the Bootstrap theme implemented in [Sitecore.Demo.Theme](https://github.com/Sitecore/Sitecore.Demo.Theme)
 
-### Alternates
-#### Team Development for Sitecore
+## Habitat forks using other tools
+
+### Team Development for Sitecore
+
 A separate fork of the Habitat project with support for [Team Development for Sitecore (TDS)](https://www.teamdevelopmentforsitecore.com) is maintained by Hedgehog Development. [The Habitat TDS branch can be found here](https://github.com/HedgehogDevelopment/Habitat/tree/TDS)
 
-#### ORM
-If you are interested in using an ORM tool like Glass or Synthesis with Habitat, please refer to these examples:  
-https://github.com/kamsar/Habitat/tree/HabitatSynthesis  
-https://github.com/muso31/Habitat-Glass.Mapper
+### ORM
+
+If you are interested in using an ORM tool like Glass or Synthesis with Habitat, please refer to these examples:
+* https://github.com/kamsar/Habitat/tree/HabitatSynthesis
+* https://github.com/muso31/Habitat-Glass.Mapper
