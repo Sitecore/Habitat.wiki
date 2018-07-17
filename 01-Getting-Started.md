@@ -1,3 +1,5 @@
+For previous versions of Habitat on Sitecore 8, refer to [prior revisions](https://github.com/Sitecore/Habitat/wiki/01-Getting-Started/ea968110f87f8f58f5843066a017a3cc3f0e2c3f) of the Getting Started guide.
+
 ## Software Versions
 
 This version of Habitat uses the following versions of this software:
