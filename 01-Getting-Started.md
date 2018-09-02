@@ -22,9 +22,9 @@ This project assumes the following settings:
 | SQL Server          | .                                                                          | `settings.ps1` |
 | SQL Server Admin    | sa                                                                         | `settings.ps1` |
 | SQL Server Password | 12345                                                                      | `settings.ps1` |
-| SOLR Location       | c:\solr\                                                                   | `settings.ps1` |
-| SOLR URL            | [https://localhost:8983/solr](https://localhost:8983/solr) (*Note https*)  | `settings.ps1` |
-| SOLR Windows Service Name   | Solr                                                               | `settings.ps1` |
+| Solr Location       | c:\solr\                                                                   | `settings.ps1` |
+| Solr URL            | [https://localhost:8983/solr](https://localhost:8983/solr) (*Note https*)  | `settings.ps1` |
+| Solr Windows Service Name   | Solr                                                               | `settings.ps1` |
 
 <sup>1</sup> Files referred are:
 
@@ -72,10 +72,10 @@ If your Solr environment is not currently running with HTTPS, you can create an 
     * The installation requires the following files:
         * Sitecore package: `.\build\assets\Sitecore X.X.X rev. XXXXXX (OnPrem)_single.scwdp.zip`
         * Sitecore configuration: `.\build\assets\sitecore-XP0.json`
-        * Sitecore SOLR configuration: `.\build\assets\sitecore-solr.json`
+        * Sitecore Solr configuration: `.\build\assets\sitecore-solr.json`
         * xConnect package: `.\build\assets\Sitecore X.X.X rev. XXXXXX (OnPrem)_xp0xconnect.scwdp.zip`
         * xConnect configuration: `.\build\assets\xconnect-XP0.json`
-        * xConnect SOLR configuration: `.\build\assets\xconnect-solr.json`
+        * xConnect Solr configuration: `.\build\assets\xconnect-solr.json`
         * xConnect certificate configuration: `.\build\assets\xconnect-createcert.json`
         * Sitecore license: `.\build\assets\license.xml`
 1. Are you using system settings other than the defaults specified at the top of this page?
