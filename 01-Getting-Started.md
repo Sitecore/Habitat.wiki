@@ -1,14 +1,12 @@
-For previous versions of Habitat on Sitecore 8, refer to [prior revisions](https://github.com/Sitecore/Habitat/wiki/01-Getting-Started/ea968110f87f8f58f5843066a017a3cc3f0e2c3f) of the Getting Started guide.
-
 ## Software Versions
 
 This version of Habitat uses the following versions of this software:
 
 | Software      | Version |
 | ---           | --- |
-| Sitecore      | 9.0.2 rev. 180604 (9.0 Update-2) |
-| Solr          | 6.6.2 |
-| Sitecore Installation Framework | 1.2.1 |
+| Sitecore      | 9.1.0 |
+| Solr          | 7.2.1 |
+| Sitecore Installation Framework | 2.0.0 |
 
 ## Locations and settings
 
@@ -17,34 +15,34 @@ This project assumes the following settings:
 | Setting             |  Value                                                                     | Change in <sup>1 *see below*</sup> |
 | ---                 | ---                                                                        | --- |
 | Source location     | C:\projects\Habitat\                                                       | `Habitat.Dev.config` |
-| Website location    | C:\inetpub\wwwroot\habitat.dev.local\                                      | `gulp-config.js`, `settings.ps1`, `xconnect-XP0.json`, `sitecore-XP0.json`, `sitecore-ssl.json` |
-| Website URL         | [https://habitat.dev.local/](https://habitat.dev.local/)                   | `publishsettings.targets`, `settings.ps1` |
+| Website location    | C:\inetpub\wwwroot\habitat.dev.local\                                      | `gulp-config.js`, `settings.ps1`, `xconnect-XP0.json`, `sitecore-XP0.json` |
+| Website URL         | [https://habitat.dev.local/](https://habitat.dev.local/)                   | `publishsettings.targets`, `settings.ps1`, `Habitat.Website.config` |
 | SQL Server          | .                                                                          | `settings.ps1` |
 | SQL Server Admin    | sa                                                                         | `settings.ps1` |
 | SQL Server Password | 12345                                                                      | `settings.ps1` |
-| Solr Location       | c:\solr\                                                                   | `settings.ps1` |
-| Solr URL            | [https://localhost:8983/solr](https://localhost:8983/solr) (*Note https*)  | `settings.ps1` |
-| Solr Windows Service Name   | Solr                                                               | `settings.ps1` |
+| SOLR Location       | c:\solr\                                                                   | `settings.ps1` |
+| SOLR URL            | [https://localhost:8983/solr](https://localhost:8983/solr) (*Note https*)  | `settings.ps1` |
+| SOLR Windows Service Name   | Solr                                                               | `settings.ps1` |
 
 <sup>1</sup> Files referred are:
 
 * `.\src\Project\Habitat\code\App_Config\Environment\Project\Habitat.Dev.config`
+* `.\src\Project\Habitat\code\App_Config\Include\Project\Habitat.Website.config`
 * `.\gulp-config.js`
 * `.\publishsettings.targets`
 * `.\settings.ps1`
 * `.\build\assets\sitecore-XP0.json`
 * `.\build\assets\xconnect-XP0.json`
-* `.\build\Certificates\sitecore-ssl.json`
 
 ## Prerequisites
 
 **Important!: Check the prerequisites before starting the installation.**
 
 * **Do check** the prerequisites of Sitecore Experience Platform in the release notes available on [dev.sitecore.net](https://dev.sitecore.net)
-* **Do check** the [Resources](./02-Resources) page for the tools needed
+* **Do check** the [Resources](./02-Resources.md) page for the tools needed
 * **Always** run your Visual Studio or PowerShell Command Line with elevated privileges or *As Administrator*
 
-The Sitecore install script will check some prerequisites.
+The Sitecore install script will check some prerequisites, including running the SIF `Prerequisites.json` configuration.
 
 ### Solr
 
@@ -72,17 +70,22 @@ If your Solr environment is not currently running with HTTPS, you can create an 
     * The installation requires the following files:
         * Sitecore package: `.\build\assets\Sitecore X.X.X rev. XXXXXX (OnPrem)_single.scwdp.zip`
         * Sitecore configuration: `.\build\assets\sitecore-XP0.json`
-        * Sitecore Solr configuration: `.\build\assets\sitecore-solr.json`
+        * Sitecore SOLR configuration: `.\build\assets\sitecore-solr.json`
         * xConnect package: `.\build\assets\Sitecore X.X.X rev. XXXXXX (OnPrem)_xp0xconnect.scwdp.zip`
         * xConnect configuration: `.\build\assets\xconnect-XP0.json`
-        * xConnect Solr configuration: `.\build\assets\xconnect-solr.json`
-        * xConnect certificate configuration: `.\build\assets\xconnect-createcert.json`
+        * xConnect SOLR configuration: `.\build\assets\xconnect-solr.json`
+        * Identity Server package: `.\build\assets\Sitecore.IdentityServer X.X.X rev. XXXXXX (OnPrem)_identityserver.scwdp.zip`
+        * Identity Server configuration: `.\build\assets\IdentityServer.json`
+        * Certificate configuration: `.\build\assets\createcert.json`
+        * Prerequisites configuration: `.\build\assets\Prerequisites.json`
+        * Single Developer configuration: `.\build\assets\XP0-SingleDeveloper.json`
         * Sitecore license: `.\build\assets\license.xml`
 1. Are you using system settings other than the defaults specified at the top of this page?
     * If yes, you need to update the files accordingly.
     * **Include or omit trailing slashes as per the default setting in each file!**
 1. Open an elevated privileges PowerShell command prompt (started with **Run as administrator**)
 1. Run **`.\install-xp0.ps1`**
+    * On subsequent runs of the install, you may use the `-SkipPrerequisites` flag to skip prerequisite checks.
 
 ### 2. Build and Deploy Habitat
 
