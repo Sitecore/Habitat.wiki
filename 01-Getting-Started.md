@@ -63,10 +63,11 @@ If your Solr environment is not currently running with HTTPS, you can create an 
 ### 1. Installing Sitecore
 
 1. **Clone** the [Habitat repository](https://github.com/Sitecore/Habitat/) to your local file system.
-1. Download the correct version of Sitecore from [dev.sitecore.net](https://dev.sitecore.net/Downloads.aspx) and place it in the `.\build\assets` folder.
+1. Download the *WDP XP0 packages* of the correct version of Sitecore from [dev.sitecore.net](https://dev.sitecore.net/Downloads.aspx) and unzip its contents into the `.\build\assets` folder.
     * Habitat will install by default on an *Sitecore XP Single*, i.e. a standalone version of Sitecore CMS including xConnect.
-    * The currently supported version is defined in the `.\settings.ps1` file
-    * The installation requires the following files:
+    * The currently supported version is defined above and in the `.\settings.ps1` file.
+1. Unzip the *XP0 Configuration files* into the same folder.
+    * The installation requires the following files, which should now all be present:
         * Sitecore package: `.\build\assets\Sitecore X.X.X rev. XXXXXX (OnPrem)_single.scwdp.zip`
         * Sitecore configuration: `.\build\assets\sitecore-XP0.json`
         * Sitecore SOLR configuration: `.\build\assets\sitecore-solr.json`
